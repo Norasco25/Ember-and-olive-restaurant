@@ -15,7 +15,7 @@ A clean, modern restaurant website built from scratch to practice semantic HTML 
 
 ## 🛠️ Built With
 * **HTML5** — Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`)
-* *(Optional: Add **CSS3** or **JavaScript** here if you used them for styling or interactivity)*
+* Some **CSS** and **JavaScript**
 
 ## 🚀 How to View
 1. Clone or download this repository:
