@@ -15,14 +15,24 @@ A clean, modern restaurant website built from scratch to practice semantic HTML 
 
 ## 🛠️ Built With
 * **HTML5** — Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`)
-* Some **CSS** and **JavaScript**
+* **CSS** and **vanilla JavaScript**
+* **Python / Django** — server and reservation handling (SQLite)
+* **Node.js** — static-preview build tooling (no npm dependencies)
 
 ## 🚀 How to View
-1. Clone or download this repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Open the project folder and double-click `index.html` to view it in your browser.
+The site lives in the `ember-olive/` folder. Clone the repository and run the Django site from there (requires Python 3.10+ and Node.js 18+):
+
+```bash
+git clone https://github.com/Norasco25/Ember-and-olive-restaurant.git
+cd Ember-and-olive-restaurant/ember-olive
+python -m venv .venv
+source .venv/bin/activate  # Windows instead: .venv\Scripts\activate
+python -m pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
+
+Then open http://127.0.0.1:8000 in your browser. For a static design preview only (no reservation submission), run `npm run build` in `ember-olive/` and open `dist/index.html`. See [`ember-olive/README.md`](ember-olive/README.md) for admin setup, customization, and production notes.
 
 ## 🎯 What I Practiced
 * Writing clean, semantic HTML5 markup
