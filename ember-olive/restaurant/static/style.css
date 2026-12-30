@@ -5,3 +5,6 @@
 .skip-link{position:absolute;left:-999px;top:0;background:#fff;color:#1d2b23;padding:.6rem 1rem;z-index:20}
 .skip-link:focus{left:8px;top:8px}
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Visible keyboard focus on links, buttons, and form fields. */
+:focus-visible{outline:3px solid #c64f2b;outline-offset:3px}

@@ -23,6 +23,12 @@ npm run check
 ```
 The dist directory is a static design preview. It does not submit or store reservations. The Django site accepts pending requests; it does not send emails or automatically confirm table availability. Staff manage requests through Django admin.
 
+## Tests
+```sh
+python manage.py test   # reservation rules: pending status, past dates, Mondays, service hours, CSRF
+npm run check           # syntax-check the browser JavaScript
+```
+
 ## Customize
 Edit restaurant/templates/index.html for restaurant name, menu, sample hours and copy. Edit restaurant/static/style.css for styling. Replace illustrative Unsplash photos with your own licensed images. Google Fonts and images require internet access.
 

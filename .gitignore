@@ -1,0 +1,14 @@
+# IDE and OS files
+.idea/
+.DS_Store
+
+# Python / Django
+__pycache__/
+*.pyc
+.venv/
+ember-olive/db.sqlite3
+ember-olive/staticfiles/
+
+# Local environment (never commit secrets)
+.env
+*.log
